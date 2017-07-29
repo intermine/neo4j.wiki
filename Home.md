@@ -2,6 +2,6 @@
 
 The aim of this project is to develop a prototype of InterMine which is based on Neo4j.
 
-To know about various loaders which are used to fill data in InterMine Neo4j graph, check out [Loaders wiki](/Loaders).
+To know about various loaders which are used to fill data in InterMine Neo4j graph, check out [Loaders wiki](https://github.com/intermine/neo4j/wiki/Loaders).
 
-To know about metagraph is being used as a schema in the InterMine Neo4j graph, check out [Metadata wiki](/Metadata).
+To know about metagraph is being used as a schema in the InterMine Neo4j graph, check out [Metadata wiki](https://github.com/intermine/neo4j/wiki/Metadata).
